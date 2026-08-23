@@ -1,0 +1,15 @@
+{
+  "name": "r2-football-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "R2 Football News - live football news and match center for Railway",
+  "main": "server.js",
+  "scripts": {"start":"node server.js"},
+  "engines": {"node":">=20"},
+  "dependencies": {
+    "axios":"^1.11.0",
+    "cors":"^2.8.5",
+    "express":"^5.1.0",
+    "rss-parser":"^3.13.0"
+  }
+}
